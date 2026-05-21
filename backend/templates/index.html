@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pneumonia Detection System</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="container">
+    <div class="upload-card">
+        <h2>Upload Chest X-Ray</h2>
+
+        <input type="file" id="imageInput" accept="image/*">
+
+        <div class="preview-box">
+            <img id="preview">
+        </div>
+
+        <!-- V1 BUTTON -->
+        <button onclick="predict()">Analyze Image</button>
+
+        <!-- V2 BUTTON -->
+        <button class="secondary" onclick="predictWithCircle()">
+            Analyze + Show Infection
+        </button>
+
+        <h3 id="prediction"></h3>
+
+        <div class="progress">
+            <div id="confidence-bar"></div>
+        </div>
+
+        <p id="confidence-text"></p>
+
+        <!-- V2 OUTPUT -->
+        <div class="image-row" id="circleRow" style="display:none;">
+            <div>
+                <h4>Detected Region</h4>
+                <img id="circleImg">
+            </div>
+        </div>
+    </div>
+</div>
+<header>
+   <section class="info-section">
+    <div class="info-content">
+        <h2>Welcome to Pneumonia Detection System</h2>
+        <p>
+            Welcome to our AI-powered Pneumonia Detection System. This platform is 
+            designed to assist healthcare professionals and users in identifying 
+            pneumonia from Chest X-Ray images using advanced Deep Learning techniques.
+        </p>
+        <p>
+            Early detection of pneumonia can significantly improve treatment outcomes. 
+            Our system analyzes uploaded X-ray images and provides a quick prediction 
+            along with confidence level to support medical decision-making.
+        </p>
+
+        <h3>What is Pneumonia?</h3>
+        <p>
+            Pneumonia is a serious respiratory infection that affects one or both lungs. 
+            It causes inflammation in the tiny air sacs called alveoli, which may fill 
+            with fluid or pus. This condition makes breathing painful and limits oxygen 
+            intake in the body.
+        </p>
+        <p>
+            Common symptoms include persistent cough, fever, chills, shortness of breath, 
+            chest pain while breathing, fatigue, and in severe cases, difficulty in 
+            maintaining oxygen levels.
+        </p>
+
+        <h3>How Does Pneumonia Occur?</h3>
+        <p>
+            Pneumonia can be caused by bacteria, viruses, or fungi. It often spreads 
+            through air droplets when an infected person coughs or sneezes. It can also 
+            develop as a complication after a cold, flu, or other respiratory infections.
+        </p>
+        <p>
+            Individuals at higher risk include infants, elderly people, smokers, and 
+            those with weakened immune systems or chronic diseases such as asthma, 
+            diabetes, or heart conditions.
+        </p>
+
+        <h3>Why Use This System?</h3>
+        <p>
+            ✔ Provides quick preliminary analysis of Chest X-Ray images<br>
+            ✔ Assists doctors in reducing manual workload<br>
+            ✔ Helps in early screening and faster diagnosis<br>
+            ✔ Uses Deep Learning models for improved accuracy
+        </p>
+
+        <h3>How to Use</h3>
+        <p>
+            Simply scroll down to the upload section, choose a Chest X-Ray image, 
+            and click on "Analyze Image" to get the prediction result. 
+            You can also use the "Analyze + Show Infection" option to visualize 
+            the suspected infected region.
+        </p>
+    </div>
+</section>
+</header>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
